@@ -1,132 +1,127 @@
-# Sankarshan C N
+<div align="center">
 
-### M.Tech Data Science | Data Analytics · Machine Learning · Problem Solving
+# Hi, I'm Sankarshan C N 👋
 
-I work at the intersection of data, analytics and technology, with an interest in building solutions that address practical problems.
+### Data Analytics · Machine Learning · Problem Solving
 
-Currently pursuing my M.Tech in Data Science, I focus on working with real-world datasets, developing analytical workflows, experimenting with machine-learning techniques and applying programming concepts to solve computational problems.
+**Turning raw data into clear insights and practical solutions.**
 
-My project experience spans data analytics, business intelligence, machine learning, SQL-based analysis and algorithmic optimization. I enjoy understanding the problem behind the data just as much as developing the technical solution.
+M.Tech Data Science student · Bengaluru, India
 
-**Based in Bengaluru, India.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sankarshan-c-n-0429582a4/)
+[![Repositories](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/Sankarshancn-lab?tab=repositories)
 
----
-
-## TECHNICAL EXPERTISE
-
-| Area               | Technologies & Concepts                                    |
-| ------------------ | ---------------------------------------------------------- |
-| Programming        | Python, Java, SQL                                          |
-| Data Analysis      | Pandas, NumPy, Excel                                       |
-| Visualization & BI | Power BI, Matplotlib, Seaborn                              |
-| Machine Learning   | Scikit-learn, Regression, Classification, Clustering       |
-| Databases          | MySQL, SQLite                                              |
-| Development        | Flask, Git, GitHub, Jupyter Notebook                       |
-| Algorithms         | Graph Algorithms, Dijkstra, A*, KD-Trees, TSP Optimization |
+</div>
 
 ---
 
-## SELECTED PROJECTS
+## 🚀 About Me
 
-### 01. Logistics Optimization Engine
+I like understanding the problem behind the data as much as building the solution. My work spans **data analytics, business intelligence, machine learning, SQL analysis and algorithmic optimization**.
 
-**Python · Data Structures & Algorithms · Graph Optimization**
-
-An algorithm-driven logistics routing engine designed to explore scalable route optimization and computational efficiency.
-
-* Implemented Dijkstra's algorithm and A* search.
-* Explored graph representations, including CSR.
-* Integrated KD-Tree spatial indexing.
-* Implemented exact and heuristic approaches to the Travelling Salesperson Problem.
-* Conducted performance benchmarking and scalability testing.
-
-**GitHub:** [Logistics Optimization Engine](https://github.com/Sankarshancn-lab/logistics-optimization-engine)
-
-### 02. Cryptocurrency Market Analysis
-
-**Python · CoinGecko API · Machine Learning**
-
-Developed a cryptocurrency market analysis workflow covering API-based data collection, data preparation, exploratory analysis and machine-learning experiments.
-
-* Collected cryptocurrency market information using the CoinGecko API.
-* Performed data cleaning, feature engineering and statistical analysis.
-* Experimented with regression, classification and K-Means clustering.
-* Explored feature importance and unusual market movements.
-
-**GitHub:** [Cryptocurrency Market Analysis](https://github.com/Sankarshancn-lab/crypto-market-analysis)
-
-### 03. E-commerce Customer Behaviour Analysis
-
-**Python · Pandas · Machine Learning**
-
-Explored customer behaviour and purchasing patterns through data preprocessing, exploratory analysis and machine-learning techniques.
-
-**GitHub:** [E-commerce Customer Behaviour Analysis](https://github.com/Sankarshancn-lab/ecommerce-customer-behavior-analysis)
-
-### 04. Financial Risk Analysis
-
-**Python · Pandas · Data Visualization**
-
-Worked with financial transaction data to explore data quality, patterns and risk-related characteristics through analytical techniques.
-
-**GitHub:** [Financial Risk Analysis](https://github.com/Sankarshancn-lab/barclays-financial-risk-analysis)
-
-### 05. Customer Retention Analytics
-
-**Power BI · Business Intelligence**
-
-Developed an interactive business intelligence dashboard focused on customer retention and business performance analysis.
-
-**GitHub:** [Customer Retention Analytics](https://github.com/Sankarshancn-lab/walmart-customer-retention-analytics)
-
-### 06. Logistics SQL Analysis
-
-**MySQL · Advanced SQL · Data Analysis**
-
-Analysed logistics operations using SQL queries to investigate shipment performance, route efficiency, warehouse operations and delivery agent productivity.
-
-Applied joins, CTEs, window functions, aggregations and data-cleaning techniques.
-
-**GitHub:** [Logistics SQL Analysis](https://github.com/Sankarshancn-lab/fedex-logistics-sql-analysis)
-
-### 07. Tesla Social Media Analytics
-
-**Microsoft Excel · Business Analytics**
-
-Explored social media performance through engagement metrics, platform comparisons, hashtag analysis and campaign-related insights.
-
-**GitHub:** [Tesla Social Media Analytics](https://github.com/Sankarshancn-lab/tesla-social-media-analytics)
+- 🎓 Pursuing an **M.Tech in Data Science**
+- 🔍 Working with real-world datasets and analytical workflows
+- 🌱 Exploring **model deployment, Docker and MLOps**
+- 🎯 Focused on insights that support business decisions
 
 ---
 
-## AREAS OF FOCUS
+## 🛠️ Tech Stack
 
-* Developing practical data analytics and machine-learning solutions.
-* Strengthening SQL, database management and analytical problem-solving.
-* Exploring model deployment, Docker and MLOps.
-* Improving algorithmic thinking and software development fundamentals.
-* Understanding how data-driven insights support business decisions.
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+
+**Data and Machine Learning**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Visualization and BI**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+
+**Databases and Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Algorithms:** Graph algorithms · Dijkstra · A* · KD-Trees · TSP optimization
 
 ---
 
-## EDUCATION
+## ⭐ Featured Projects
 
-**M.Tech – Data Science**
-JSS Academy of Technical Education, Bengaluru
+### 🚚 [Logistics Optimization Engine](https://github.com/Sankarshancn-lab/logistics-optimization-engine)
 
-**Bachelor of Engineering**
-Ballari Institute of Technology and Management | 2025
+`Python` `Data Structures & Algorithms` `Graph Optimization`
+
+A routing engine built to explore scalable route optimization and computational efficiency.
+
+- Implemented **Dijkstra** and **A\*** search, with CSR graph representation
+- Added **KD-Tree** spatial indexing
+- Solved the **Travelling Salesperson Problem** with exact and heuristic methods
+- Benchmarked performance and tested scalability
+
+### 📈 [Cryptocurrency Market Analysis](https://github.com/Sankarshancn-lab/crypto-market-analysis)
+
+`Python` `CoinGecko API` `Machine Learning`
+
+An end-to-end workflow from API data collection to machine-learning experiments.
+
+- Collected market data through the **CoinGecko API**
+- Performed cleaning, feature engineering and statistical analysis
+- Experimented with regression, classification and **K-Means** clustering
+- Explored feature importance and unusual market movements
+
+### 🗄️ [Logistics SQL Analysis](https://github.com/Sankarshancn-lab/fedex-logistics-sql-analysis)
+
+`MySQL` `Advanced SQL` `Data Analysis`
+
+An investigation of shipment performance, route efficiency, warehouse operations and delivery agent productivity.
+
+- Applied **joins, CTEs, window functions** and aggregations
+- Used SQL-based data-cleaning techniques
 
 ---
 
-## LET'S CONNECT
+## 📂 More Projects
 
-I'm interested in connecting with professionals, developers and teams working in Data Analytics, Data Science, Machine Learning and technology-driven problem solving.
-
-* **GitHub:** [Sankarshancn-lab](https://github.com/Sankarshancn-lab)
-* **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sankarshan-c-n-0429582a4/)
-* **Location:** Bengaluru, India
+| Project | What it explores | Tools |
+| --- | --- | --- |
+| [E-commerce Customer Behaviour](https://github.com/Sankarshancn-lab/ecommerce-customer-behavior-analysis) | Customer behaviour and purchasing patterns | Python, Pandas, ML |
+| [Financial Risk Analysis](https://github.com/Sankarshancn-lab/barclays-financial-risk-analysis) | Data quality and risk patterns in transactions | Python, Pandas |
+| [Customer Retention Analytics](https://github.com/Sankarshancn-lab/walmart-customer-retention-analytics) | Retention and business performance dashboard | Power BI |
+| [Tesla Social Media Analytics](https://github.com/Sankarshancn-lab/tesla-social-media-analytics) | Engagement, platforms, hashtags and campaigns | Excel |
 
 ---
+
+## 🎓 Education
+
+| Degree | Institution | Year |
+| --- | --- | --- |
+| M.Tech, Data Science | JSS Academy of Technical Education, Bengaluru | 2025 – Present |
+| B.E., Artificial Intelligence and Machine Learning | Ballari Institute of Technology and Management | 2025 |
+
+---
+
+<div align="center">
+
+## 🤝 Let's Connect
+
+I'm keen to connect with people working in **Data Analytics, Data Science and Machine Learning**.
+
+**[Message me on LinkedIn](https://www.linkedin.com/in/sankarshan-c-n-0429582a4/)**
 
 *Building practical solutions, strengthening fundamentals and continuously learning.*
+
+</div>
