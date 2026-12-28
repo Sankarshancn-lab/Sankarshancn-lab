@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Sankarshan C N 👋
+# Hi, I'm Sankarshan C N 
 
 ### Data Analytics · Machine Learning · Problem Solving
 
