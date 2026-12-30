@@ -6,7 +6,7 @@
 
 **Turning raw data into clear insights and practical solutions.**
 
-M.Tech Data Science student · Bengaluru, India
+M.Tech Data Science · Bengaluru, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sankarshan-c-n-0429582a4/)
 [![Repositories](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/Sankarshancn-lab?tab=repositories)
